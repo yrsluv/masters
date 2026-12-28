@@ -3,3 +3,4 @@ repos:
   rev: v2.9.0
   hooks:
     - id: conventional-commits
+      language_version: system

@@ -2,3 +2,7 @@
 	path = infrastructure/terraform
 	url = git@github.com:yrsluv/masters-terraform.git
 	branch = master
+[submodule "infrastructure/ansible"]
+	path = infrastructure/ansible
+	url = git@github.com:yrsluv/masters-ansible.git
+	branch = master
